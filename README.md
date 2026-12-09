@@ -94,3 +94,10 @@ Este proyecto está bajo la licencia [MIT](https://opensource.org/licenses/MIT).
 ---
 
 🚀 ¡Disfruta optimizando tus ventas en Mercado Libre con esta herramienta!
+
+## Dependabot
+
+- **Configuración:** [`.github/dependabot.yml`](.github/dependabot.yml)
+- **Alerts / updates:** [Dependabot](https://github.com/daos209/Multi-Stock-Sync/security/dependabot)
+
+Las actualizaciones y correcciones de seguridad se revisan en PRs; **no hay merge automático**.
